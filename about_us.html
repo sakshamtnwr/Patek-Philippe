@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    
+    <style>
+         .patek_calatrava {
+        height: 80px;
+        width: auto; 
+        margin-right: 15px; 
+        position:absolute
+        }
+        
+        .logo-text {
+            font-weight: bold;
+            font-size: 25px; 
+            display: inline-block;
+            position:absolute;
+            top: 50px;
+            color: #c49587;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f7f5e9;;
+        }
+        .faq-container {
+            max-width: 600px;
+            margin: auto;
+        }
+        .faq {
+            background-color: #fff;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            margin: 10px 0;
+            padding: 10px;
+            cursor: pointer;
+            transition: background-color 1s ease;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq:hover {
+            background-color: #e9ecef;
+        }
+        .faq-answer {
+            display: none;
+            padding: 10px;
+            border-top: 1px solid #ccc;
+            margin-top: 10px;
+            transition: max-height 1s ease-in-out;
+            overflow: hidden;
+        }
+        .toggle-icon {
+            font-size: 20px;
+            transition: transform 1s ease;
+        }
+        .faq.active .toggle-icon {
+            transform: rotate(45deg);
+        }
+        
+        
+        .highlight-text02 {
+            font-size: 20px;   
+            font-weight: 500;  
+            margin: 20px 0;     
+        }
+        .highlight-text {
+            text-align: center; 
+            font-size: 48px;   
+            font-weight: bold;      
+        }
+        
+    </style>
+</head>
+<body>
+    <header class="text-gray-600 body-font">
+        <div class="container mx-auto flex flex-wrap p-5 flex-col md:flex-row items-center">
+            <a class="logo-container flex title-font font-medium items-center text-gray-900 mb-4 md:mb-0">
+                <img class="patek_calatrava" src="logo_patek_calatrava_beige.svg" alt="Patek Philippe">
+                <span class="logo-text">Patek Philippe</span>
+            </a>
+    <nav class="md:ml-auto flex flex-wrap items-center text-base justify-center">
+        <a href="index.html" class="highlight-text02 mr-5 hover:text-gray-900">Home</a>
+        <a href="our_watches.html" class="highlight-text02 mr-5 hover:text-gray-900">Our Watches</a>
+        <a href="retails_and_services.html" class="highlight-text02 mr-5 hover:text-gray-900">Retails and services</a>
+        <a href="wishlist.html" class="highlight-text02 mr-5 hover:text-gray-900">Wishlist</a>
+        <a href="about_us.html" class="highlight-text02 mr-5 hover:text-gray-900">About Us</a>
+    </nav>
+    
+</div>
+</header>
+<hr>
+<br>
+<br>
+<div class="highlight-text">About Us</div>
+      <section class="text-gray-600 body-font">
+        <div class="container mx-auto flex px-5 py-24 md:flex-row flex-col items-center">
+          <div class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
+            <h1 class="title-font sm:text-4xl text-3xl mb-4 font-medium text-gray-900">The power of independence
+            </h1>
+            <p class="mb-8 leading-relaxed">Patek Philippe is sparing no effort to preserve its independence. Accordingly, the company relies on its own leverage to achieve growth, both as regards investing for the future and in its production resources. All major projects such as the manufacture in Plan-les-Ouates with the annex building, the exclusive salons in Geneva, Paris, and London, the Patek Philippe Museum and the ateliers and subsidiaries in the Jura region were fully self-financed. Patek Philippe's intention is to independently pursue the path that led to its success.
+
+</p>
+            
+          </div>
+          <div class="lg:max-w-lg lg:w-full md:w-1/2 w-5/6">
+            <img class="object-cover object-center rounded" alt="hero" src="img-manufature_enBref_stern1600@2x.jpg">
+          </div>
+        </div>
+      </section>
+
+
+    <div class="faq-container bgm">
+        
+        
+        <div class="faq" onclick="toggleAnswer(this)">
+            <h3>What is our mission?</h3>
+            <span class="toggle-icon">+</span>
+            <div class="faq-answer">
+                <p>Our mission is to provide high-quality products and services that enhance the lives of our customers.</p>
+            </div>
+        </div>
+        
+        <div class="faq" onclick="toggleAnswer(this)">
+            <h3>How can you contact us?</h3>
+            <span class="toggle-icon">+</span>
+            <div class="faq-answer">
+                <p>You can contact us through our contact page or by emailing us at support@example.com.</p>
+            </div>
+        </div>
+        
+        <div class="faq" onclick="toggleAnswer(this)">
+            <h3>What services do we offer?</h3>
+            <span class="toggle-icon">+</span>
+            <div class="faq-answer">
+                <p>We offer a wide range of services, including product development, consulting, and customer support.</p>
+            </div>
+        </div>
+    </div>
+    <br>
+    <br>
+    <br>
+    <br>
+
+
+    <footer class="text-gray-600 body-font"></footer>
+  
+    <div class="flex-grow flex flex-wrap md:pl-20 -mb-10 md:mt-0 mt-10 md:text-left text-center">
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">COLLECTION</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Grand Complications</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Calatrava</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Gondolo</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Golden Ellipse</a>
+          </li>
+        </nav>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">COMPANY</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Savoir-Faire <br> The Manufacture</a>
+          </li>
+         
+        </nav>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">OTHERS</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Wallpapers</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Glossary</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Cookie Settings</a>
+          </li>
+         
+        </nav>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">RETAIL</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Patek Philippe Salons <br> Authorized Retailers</a>
+          </li>
+         
+        </nav>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">SERVICES</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Owners</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Instructions for use & settings</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Service Centers</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">Extract from the archives</a>
+          </li>
+        </nav>
+      </div>
+      <div class="lg:w-1/4 md:w-1/2 w-full px-4">
+        <h2 class="title-font font-medium text-gray-900 tracking-widest text-sm mb-3">CONTACT US</h2>
+        <nav class="list-none mb-10">
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">CONTACT</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">CAREER</a>
+          </li>
+          <li>
+            <a class="text-gray-600 hover:text-gray-800">PRESS</a>
+          </li>
+          
+        </nav>
+      </div>
+    </div>
+  </div>
+  <br>
+  <hr>
+  <div class="bg-gray-100">
+    <div class="container mx-auto py-4 px-5 flex flex-wrap flex-col sm:flex-row">
+      <p class="text-gray-500 text-sm text-center sm:text-left">© 2024 Patek Philippe SA —
+       
+      </p>
+      <span class="inline-flex sm:ml-auto sm:mt-0 mt-2 justify-center sm:justify-start">
+        <a class="text-gray-500">
+          <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+            <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"></path>
+          </svg>
+        </a>
+        <a class="ml-3 text-gray-500">
+          <svg fill="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+            <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"></path>
+          </svg>
+        </a>
+        <a class="ml-3 text-gray-500">
+          <svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class="w-5 h-5" viewBox="0 0 24 24">
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zm1.5-4.87h.01"></path>
+          </svg>
+        </a>
+        <a class="ml-3 text-gray-500">
+          <svg fill="currentColor" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="0" class="w-5 h-5" viewBox="0 0 24 24">
+            <path stroke="none" d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"></path>
+            <circle cx="4" cy="4" r="2" stroke="none"></circle>
+          </svg>
+        </a>
+      </span>
+    </div>
+  </div>
+</footer>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio,line-clamp,container-queries"></script>
+    <script>
+        function toggleAnswer(faqElement) {
+            const answer = faqElement.querySelector('.faq-answer');
+            const icon = faqElement.querySelector('.toggle-icon');
+
+            // Toggle answer display
+            if (answer.style.display === 'block') {
+                answer.style.display = 'none';
+                icon.textContent = '+'; 
+                faqElement.classList.remove('active');
+            } else {
+                answer.style.display = 'block';
+                icon.textContent = '✖'; 
+                faqElement.classList.add('active');
+            }
+        }
+    </script>
+</body>
+</html>
